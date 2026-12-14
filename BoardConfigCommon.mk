@@ -81,7 +81,9 @@ KERNEL_LTO := thin
 TARGET_KERNEL_CONFIG := \
 	gki_defconfig \
 	vendor/xiaomi_mt6895.config \
-	vendor/$(PRODUCT_DEVICE).config
+	vendor/$(PRODUCT_DEVICE).config \
+	vendor/$(PRODUCT_DEVICE)-vendor.config \
+	vendor/$(PRODUCT_DEVICE)-7.3.config
 
 TARGET_KERNEL_DTB := \
     vendor/mediatek/mt6895.dtb \
