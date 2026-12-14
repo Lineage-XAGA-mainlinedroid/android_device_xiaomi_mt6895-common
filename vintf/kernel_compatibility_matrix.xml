@@ -1,0 +1,14 @@
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<compatibility-matrix version="9.0" type="framework">
+    <!--
+         xaga runs the android18-7.3 kernel (Linux 7.3). The A17 framework
+         compatibility matrices only carry <kernel> entries up to 6.18, so
+         declare the 7.3 kernel here. This file must be the first input in
+         DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE because assemble_vintf
+         only reads non-<hal> entries from the first input matrix.
+    -->
+    <kernel version="7.3.0"/>
+</compatibility-matrix>

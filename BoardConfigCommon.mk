@@ -69,6 +69,11 @@ DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest.xml
 ifeq ($(TARGET_HAS_UDFPS),true)
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_udfps.xml
 endif
+# The first matrix input carries non-<hal> entries; declare the Linux 7.3
+# kernel there because the A17 framework matrices only go up to 6.18.
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := \
+    $(COMMON_PATH)/vintf/kernel_compatibility_matrix.xml \
+    $(DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE)
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     hardware/mediatek/vintf/mediatek_framework_compatibility_matrix.xml \
     hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml
