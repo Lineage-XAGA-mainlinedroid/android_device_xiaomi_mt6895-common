@@ -370,3 +370,5 @@ PRODUCT_COPY_FILES += \
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/mt6895-common/mt6895-common-vendor.mk)
+$(call inherit-product, device/xiaomi/libmali-r54/libmali-r54.mk)
+$(call inherit-product, vendor/xiaomi/libmali-r54/libmali-r54-vendor.mk)

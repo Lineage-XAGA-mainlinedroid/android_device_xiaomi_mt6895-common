@@ -29,3 +29,6 @@ persist.dbg.wfc_avail_ovr=1
 # Skia tracing
 debug.hwui.skia_tracing_enabled=false
 debug.hwui.skia_use_perfetto_track_events=false
+
+# eBPF: spoof LTS kernel version for userspace NetBpfLoad/kernel checks
+ro.bpf.kver_override=6.18.0
