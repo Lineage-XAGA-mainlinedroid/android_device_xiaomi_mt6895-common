@@ -83,6 +83,8 @@ TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_HEADER_ARCH := arm64
 TARGET_KERNEL_SOURCE := kernel/xiaomi/mt6895
 KERNEL_LTO := thin
+# SwiftShader JIT needs executable memory for software Vulkan.
+PRODUCT_REQUIRES_INSECURE_EXECMEM_FOR_SWIFTSHADER := true
 # Upstream disallows Rust + ThinLTO + DEBUG_INFO_BTF because pahole 1.25
 # cannot exclude Rust CUs from LTO-merged DWARF, producing malformed BTF.
 # Build Rust without debug info so only C/asm types enter BTF; Rust symbol

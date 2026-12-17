@@ -39,8 +39,8 @@ dalvik.vm.image-dex2oat-cpu-set=4,5,6,7
 dalvik.vm.image-dex2oat-threads=4
 
 # Display
-ro.hardware.egl=meow
-ro.hardware.vulkan=mali
+ro.hardware.egl=angle
+ro.hardware.vulkan=pastel
 ro.vendor.composer_version=2.3
 ro.vendor.mtk_aod_support=1
 ro.hardware.hwcomposer=mtk_common
