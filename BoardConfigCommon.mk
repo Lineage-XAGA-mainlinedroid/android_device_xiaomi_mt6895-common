@@ -83,6 +83,11 @@ TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_HEADER_ARCH := arm64
 TARGET_KERNEL_SOURCE := kernel/xiaomi/mt6895
 KERNEL_LTO := thin
+# Upstream disallows Rust + ThinLTO + DEBUG_INFO_BTF because pahole 1.25
+# cannot exclude Rust CUs from LTO-merged DWARF, producing malformed BTF.
+# Build Rust without debug info so only C/asm types enter BTF; Rust symbol
+# gendwarfksyms is skipped in the corresponding kernel Makefile condition.
+TARGET_KERNEL_ADDITIONAL_FLAGS += KRUSTFLAGS=-Cdebuginfo=0
 TARGET_KERNEL_CONFIG := \
 	gki_defconfig \
 	vendor/xiaomi_mt6895.config \
