@@ -46,7 +46,9 @@ PRODUCT_PACKAGES += \
     android.hardware.audio@7.1-impl \
     android.hardware.audio.effect@7.0-impl \
     android.hardware.soundtrigger@2.3-impl \
-    android.hardware.audio.service.mediatek
+    android.hardware.audio.service.mediatek \
+    android.hardware.soundtrigger3-impl \
+    vendor.mediatek.hardware.audio-impl
 
 PRODUCT_PACKAGES += \
     audio.primary.default \

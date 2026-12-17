@@ -1,0 +1,2 @@
+# SwiftShader JIT needs executable memory for software rendering.
+allow bootanim self:process execmem;

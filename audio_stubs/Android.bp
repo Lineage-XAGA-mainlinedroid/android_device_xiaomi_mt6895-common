@@ -1,0 +1,25 @@
+cc_library_shared {
+    name: "android.hardware.soundtrigger3-impl",
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: ["soundtrigger3_impl.cpp"],
+    cflags: ["-Wall", "-Werror"],
+    shared_libs: [
+        "libbinder_ndk",
+        "liblog",
+        "android.hardware.soundtrigger3-V1-ndk",
+    ],
+}
+
+cc_library_shared {
+    name: "vendor.mediatek.hardware.audio-impl",
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: ["mtkaudio_impl.cpp"],
+    cflags: ["-Wall", "-Werror"],
+    shared_libs: [
+        "libbinder_ndk",
+        "liblog",
+        "vendor.mediatek.hardware.audio-V1-ndk",
+    ],
+}
