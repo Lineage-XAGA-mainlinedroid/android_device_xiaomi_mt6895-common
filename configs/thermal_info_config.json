@@ -94,5 +94,50 @@
             "Multiplier": 0.001
         }
     ],
-    "CoolingDevices": []
+    "CoolingDevices": [
+        {
+            "Name": "cpufreq-cpu0",
+            "Type": "CPU"
+        },
+        {
+            "Name": "cpufreq-cpu4",
+            "Type": "CPU"
+        },
+        {
+            "Name": "cpufreq-cpu7",
+            "Type": "CPU"
+        },
+        {
+            "Name": "devfreq-13000000.mali",
+            "Type": "GPU"
+        },
+        {
+            "Name": "mutt-pa1",
+            "Type": "MODEM"
+        },
+        {
+            "Name": "tx-pwr-pa1",
+            "Type": "MODEM"
+        },
+        {
+            "Name": "mutt-pa2",
+            "Type": "MODEM"
+        },
+        {
+            "Name": "tx-pwr-pa2",
+            "Type": "MODEM"
+        },
+        {
+            "Name": "scg-off-pa2",
+            "Type": "MODEM"
+        },
+        {
+            "Name": "charger-cooler",
+            "Type": "BATTERY"
+        },
+        {
+            "Name": "lcd-backlight",
+            "Type": "DISPLAY"
+        }
+    ]
 }
