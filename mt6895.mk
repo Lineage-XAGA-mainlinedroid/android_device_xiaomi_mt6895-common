@@ -4,6 +4,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Shipping API level (vendor API level for GRF/MSSI overlays)
+BOARD_SHIPPING_API_LEVEL := 31
+
 # Inherit generic_ramdisk product configuration
 $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 
