@@ -91,3 +91,7 @@ genfscon sysfs /devices/platform/xiaomi_charge/power_supply/bms/wakeup u:object_
 genfscon sysfs /devices/platform/xiaomi_charge/power_supply/usb/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/input/input5/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/power_supply/bbc/wakeup u:object_r:sysfs_wakeup:s0
+
+# SIM tray
+genfscon sysfs /devices/platform/soc/soc:odm/soc:odm:simtray/status u:object_r:sysfs_simtray_status:s0
+genfscon sysfs /devices/platform/odm/odm:simtray/status                 u:object_r:sysfs_simtray_status:s0

@@ -200,6 +200,9 @@ PRODUCT_PACKAGES += \
     LineageSettingsOverlayMT6895
 
 # Radio
+PRODUCT_PACKAGES += \
+    SimTrayMonitor
+
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/rsc,$(TARGET_COPY_OUT_VENDOR)/etc/rsc)
 

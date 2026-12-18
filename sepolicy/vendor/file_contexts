@@ -156,3 +156,7 @@
 
 # Thermal
 /vendor/bin/mi_thermald                                                   u:object_r:vendor_mi_thermald_exec:s0
+
+# SIM tray
+/sys/devices/platform/soc/soc:odm/soc:odm:simtray/status                u:object_r:sysfs_simtray_status:s0
+/sys/devices/platform/odm/odm:simtray/status                              u:object_r:sysfs_simtray_status:s0
