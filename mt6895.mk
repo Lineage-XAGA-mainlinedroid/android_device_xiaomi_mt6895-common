@@ -381,6 +381,14 @@ PRODUCT_VENDOR_PROPERTIES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/debug-adb/adb_keys:$(TARGET_COPY_OUT_PRODUCT)/etc/security/adb_keys
 
+# Mali r54 userspace config paths
+PRODUCT_VENDOR_PROPERTIES += \
+    vendor.mali.platform.config=/vendor/etc/mali_platform.config \
+    vendor.mali.debug.config=/vendor/etc/mali_debug.config
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/mali_debug.config:$(TARGET_COPY_OUT_VENDOR)/etc/mali_debug.config
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/mt6895-common/mt6895-common-vendor.mk)
 $(call inherit-product, device/xiaomi/libmali-r54/libmali-r54.mk)
