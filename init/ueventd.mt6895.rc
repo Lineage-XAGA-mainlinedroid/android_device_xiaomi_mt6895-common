@@ -222,6 +222,3 @@ subsystem mi_display
 #dynamic sensor
 /dev/hidraw*   0660 system system
 
-
-# Wine/Proton / Droidspaces ntsync
-/dev/ntsync               0666   root       root

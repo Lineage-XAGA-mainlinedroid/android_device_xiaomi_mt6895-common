@@ -93,8 +93,7 @@ TARGET_KERNEL_CONFIG := \
 	vendor/xiaomi_mt6895.config \
 	vendor/$(PRODUCT_DEVICE).config \
 	vendor/$(PRODUCT_DEVICE)-vendor.config \
-	vendor/$(PRODUCT_DEVICE)-7.3.config \
-	vendor/$(PRODUCT_DEVICE)-droidspaces.config
+	vendor/$(PRODUCT_DEVICE)-7.3.config
 
 TARGET_KERNEL_DTB := \
     vendor/mediatek/mt6895.dtb \
