@@ -105,13 +105,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.composer@2.3-service \
     android.hardware.memtrack-service.mediatek
 
-# Software graphics for the emulator (SwiftShader Vulkan + ANGLE)
-PRODUCT_PACKAGES += \
-    vulkan.pastel
-
-PRODUCT_SYSTEM_EXT_PROPERTIES += \
-    persist.graphics.egl=angle
-
 # DRM
 PRODUCT_PACKAGES += \
     com.android.hardware.drm.clearkey

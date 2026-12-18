@@ -32,9 +32,3 @@ debug.hwui.skia_use_perfetto_track_events=false
 
 # eBPF: spoof LTS kernel version for userspace NetBpfLoad/kernel checks
 ro.bpf.kver_override=6.18.0
-
-# Slow software-emulated boot
-ro.hw_timeout_multiplier=20
-
-# Skip bootanimation (blocked waiting for exit under software GPU)
-debug.sf.nobootanimation=1
