@@ -100,10 +100,6 @@
             "Type": "CPU"
         },
         {
-            "Name": "thermal-cpufreq-1",
-            "Type": "CPU"
-        },
-        {
             "Name": "thermal-devfreq-0",
             "Type": "GPU"
         },
