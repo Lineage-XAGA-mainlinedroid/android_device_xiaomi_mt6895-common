@@ -374,16 +374,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi)
 
-# TEMP DEBUG: enable insecure adb on this user build for bring-up logging
-PRODUCT_VENDOR_PROPERTIES += \
-    ro.debuggable=1 \
-    ro.adb.secure=0 \
-    persist.sys.usb.config=adb
-
-# TEMP DEBUG: authorize the host adb key on /product/etc/security/adb_keys
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/debug-adb/adb_keys:$(TARGET_COPY_OUT_PRODUCT)/etc/security/adb_keys
-
 # Mali r54 userspace config paths
 PRODUCT_VENDOR_PROPERTIES += \
     vendor.mali.platform.config=/vendor/etc/mali_platform.config \
