@@ -94,34 +94,5 @@
             "Multiplier": 0.001
         }
     ],
-    "CoolingDevices": [
-        {
-            "Name": "thermal-cpufreq-0",
-            "Type": "CPU"
-        },
-        {
-            "Name": "thermal-devfreq-0",
-            "Type": "GPU"
-        },
-        {
-            "Name": "mutt-pa1",
-            "Type": "MODEM"
-        },
-        {
-            "Name": "mutt-pa2",
-            "Type": "MODEM"
-        },
-        {
-            "Name": "tx-pwr-pa1",
-            "Type": "MODEM"
-        },
-        {
-            "Name": "tx-pwr-pa2",
-            "Type": "MODEM"
-        },
-        {
-            "Name": "scg-off-pa2",
-            "Type": "MODEM"
-        }
-    ]
+    "CoolingDevices": []
 }
