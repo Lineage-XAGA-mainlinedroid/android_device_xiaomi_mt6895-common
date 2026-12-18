@@ -371,6 +371,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi)
 
+# TEMP DEBUG: enable insecure adb on this user build for bring-up logging
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.debuggable=1 \
+    ro.adb.secure=0 \
+    persist.sys.usb.config=adb
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/mt6895-common/mt6895-common-vendor.mk)
 $(call inherit-product, device/xiaomi/libmali-r54/libmali-r54.mk)
