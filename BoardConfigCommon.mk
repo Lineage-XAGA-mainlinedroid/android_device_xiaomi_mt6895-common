@@ -88,6 +88,7 @@ KERNEL_LTO := thin
 # Build Rust without debug info so only C/asm types enter BTF; Rust symbol
 # gendwarfksyms is skipped in the corresponding kernel Makefile condition.
 TARGET_KERNEL_ADDITIONAL_FLAGS += KRUSTFLAGS=-Cdebuginfo=0
+TARGET_KERNEL_ADDITIONAL_FLAGS += KBUILD_GENDWARFKSYMS_STABLE=1
 TARGET_KERNEL_CONFIG := \
 	gki_defconfig \
 	vendor/xiaomi_mt6895.config \
